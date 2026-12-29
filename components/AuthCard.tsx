@@ -190,13 +190,26 @@ export default function AuthCard({ initialMode }: { initialMode: Mode }) {
               {heroTitle}
             </h2>
             <p className="mt-3 max-w-xs text-sm text-slate-300">{heroText}</p>
-            <button
+            {/* <button
               type="button"
               onClick={() => switchTo(heroTarget)}
               className="mt-6 rounded-full border border-white/40 px-6 py-2.5 text-sm font-semibold transition hover:bg-white hover:text-slate-950"
             >
               {heroButton}
-            </button>
+            </button> */}
+            {isLogin ? (
+              <p className="mt-6 text-sm font-semibold">
+                Accès démo sur demande
+              </p>
+            ) : (
+              <button
+                type="button"
+                onClick={() => switchTo(heroTarget)}
+                className="mt-6 rounded-full border border-white/40 px-6 py-2.5 text-sm font-semibold transition hover:bg-white hover:text-slate-950"
+              >
+                {heroButton}
+              </button>
+            )}
           </div>
         </aside>
 
@@ -318,7 +331,7 @@ export default function AuthCard({ initialMode }: { initialMode: Mode }) {
             </form>
           )}
 
-          <p className="mt-4 text-center text-sm text-slate-500 md:hidden">
+          {/* <p className="mt-4 text-center text-sm text-slate-500 md:hidden">
             {isLogin ? "Pas de compte ? " : isRegister ? "Déjà inscrit ? " : ""}
             <button
               type="button"
@@ -327,6 +340,10 @@ export default function AuthCard({ initialMode }: { initialMode: Mode }) {
             >
               {isLogin ? "S'inscrire" : "Se connecter"}
             </button>
+          </p> */}
+
+          <p className="mt-4 text-center text-sm text-slate-500 md:hidden">
+            Accès démo sur demande
           </p>
         </section>
       </div>

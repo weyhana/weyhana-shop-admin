@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+  return [{ source: "/inscription", destination: "/connexion", permanent: false }];
+},
   async rewrites() {
     return [
       {
